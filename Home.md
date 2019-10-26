@@ -11,7 +11,7 @@ Welcome to the 01204341-Delicipe wiki!
 * Sarita      Puttitanun       6010504848
 
 ### Epic1  :  system management     
-  Feature1.1  :  payment method 
+<br>  Feature1.1  :  payment method <br>
     Backlog1.1.1  :  credit card
     Backlog1.1.2  :  cash
   Feature1.2  :  ordering method
