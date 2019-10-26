@@ -11,8 +11,8 @@ Epics2
 Epics3
 
 ### Members :
-`Nuttrawitra Kitwatthanachai  6010504716`
-`Natthaphat  Wattanachansit   6010504724`
+Nuttrawitra Kitwatthanachai  6010504716
+> Natthaphat  Wattanachansit   6010504724> 
 Saruda      Somchitrmool     6010504821
 Savita      Kositamongkol    6010504830
 Sarita      Puttitanun       6010504848
