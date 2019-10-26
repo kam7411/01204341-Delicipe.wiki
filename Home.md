@@ -1,4 +1,3 @@
-> Welcome to the 01204341-Delicipe wiki!
 # Title : Delicipe
 
 ### Description : The delivery website provides the cooker's ingredients in many different menus.
