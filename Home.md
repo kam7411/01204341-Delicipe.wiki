@@ -12,8 +12,8 @@ Welcome to the 01204341-Delicipe wiki!
 
 ### Epic1  :  system management     
   >Feature1.1  :  payment method 
-   > Backlog1.1.1  :  credit card
-   > Backlog1.1.2  :  cash
+   >> Backlog1.1.1  :  credit card
+   >> Backlog1.1.2  :  cash
   >Feature1.2  :  ordering method
    > Backlog1.2.1  :  cancel
    > Backlog1.2.2  :  add to cart
