@@ -30,7 +30,7 @@
     Backlog2.2.7  :  difficulty level
     Backlog2.2.8  :  minimum serve for dessert
     Backlog2.2.9  :  nutrition and calories
-    Backlog2.2.10  :  required equipments
+    Backlog2.2.10 :  required equipments
  #### Feature2.3  :  search  
     Backlog2.3.1  :  search	
     Backlog2.3.2  :  search engine (filter)
