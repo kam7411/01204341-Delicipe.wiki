@@ -20,16 +20,17 @@
  #### Feature2.1  :  how it work	
     Backlog2.1.1  :  how one-time purchase work 
     Backlog2.1.2  :  how routine purchase work
- #### Feature2.2  :  dishes name
-    Backlog2.2.1  :  pictures
-    Backlog2.2.2  :  dish's ingredient and weight
-    Backlog2.2.3  :  sign information
-    Backlog2.2.4  :  quantity
-    Backlog2.2.5  :  time to cook 
-    Backlog2.2.6  :  difficulty level
-    Backlog2.2.7  :  minimum serve for dessert
-    Backlog2.2.8  :  nutrition and calories
-    Backlog2.2.9  :  required equipments
+ #### Feature2.2  :  dishs information
+    Backlog2.2.1  :  dishes name
+    Backlog2.2.2  :  pictures
+    Backlog2.2.3  :  dish's ingredient and weight
+    Backlog2.2.4  :  sign information
+    Backlog2.2.5  :  quantity
+    Backlog2.2.6  :  time to cook 
+    Backlog2.2.7  :  difficulty level
+    Backlog2.2.8  :  minimum serve for dessert
+    Backlog2.2.9  :  nutrition and calories
+    Backlog2.2.10  :  required equipments
  #### Feature2.3  :  search  
     Backlog2.3.1  :  search	
     Backlog2.3.2  :  search engine (filter)
