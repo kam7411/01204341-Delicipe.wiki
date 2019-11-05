@@ -10,7 +10,7 @@
 * Sarita      Puttitanun       6010504848
 
 ## Epic1  :  home    
- #### Feature1.1  :  daily dishes 
+ #### Feature1.1  :  daily menu 
     Backlog1.1.1  :  main course
     Backlog1.1.2  :  dessert
  #### Feature1.2  :  delicipe information
